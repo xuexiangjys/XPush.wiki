@@ -1,7 +1,7 @@
 ## 简介
 
 * [项目简介](https://github.com/xuexiangjys/XPush/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
-* [快速集成指南](https://github.com/xuexiangjys/XPush/wiki/%E5%A6%82%E4%BD%95%E5%BC%95%E7%94%A8)
+* [快速集成指南](https://github.com/xuexiangjys/XPush/wiki/%E5%BF%AB%E9%80%9F%E9%9B%86%E6%88%90%E6%8C%87%E5%8D%97)
 * [演示Demo](https://github.com/xuexiangjys/XPush/wiki/%E6%BC%94%E7%A4%BADemo%E4%BB%8B%E7%BB%8D)
 
 ## 如何使用
