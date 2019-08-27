@@ -12,5 +12,5 @@
 
 ## 拓展
 
-* [保活机制使用]()
-* [通知工具使用]()
+* [保活机制使用](https://github.com/xuexiangjys/XPush/wiki/%E4%BF%9D%E6%B4%BB%E6%9C%BA%E5%88%B6%E4%BD%BF%E7%94%A8)
+* [通知工具使用](https://github.com/xuexiangjys/XPush/wiki/%E9%80%9A%E7%9F%A5%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8)
