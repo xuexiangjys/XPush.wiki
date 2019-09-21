@@ -18,6 +18,7 @@ git clone https://github.com/xuexiangjys/XPush.git
 * [友盟推送](https://passport.umeng.com/signup)
 * [华为推送](https://id1.cloud.huawei.com/CAS/portal/userRegister/regbyemail.html)
 * [小米推送](https://cn.account.xiaomi.com/pass/register)
+* [信鸽推送](https://xg.qq.com/app/ctr_login/index#/sign_up)
 
 注册完账号之后，在推送平台注册相应的应用，以获取推送所需的APPID和APPKEY。应用名设置为：XPushDemo，包名设置为：com.xuexiang.pushdemo。
 
@@ -42,3 +43,17 @@ git clone https://github.com/xuexiangjys/XPush.git
 * 华为推送只能根据推送的token进行推送测试。
 
 * 推送的token可以在logcat中找到并复制，选择对"XPushLog"进行过滤就可以看到了。
+
+### 直接下载Demo安装包
+
+#### XPush全平台集成Demo
+
+[![XPushDemo](https://img.shields.io/badge/downloads-4.2M-blue.svg)](https://github.com/xuexiangjys/XPush/blob/master/apk/xpushdemo.apk?raw=true)
+
+![](https://github.com/xuexiangjys/XPush/blob/master/art/download_xpush.png)
+
+#### 信鸽厂商集成Demo
+
+[![信鸽demo](https://img.shields.io/badge/downloads-2.2M-blue.svg)](https://github.com/xuexiangjys/XPush/blob/master/apk/xgdemo.apk?raw=true)
+
+![](https://github.com/xuexiangjys/XPush/blob/master/art/download_xgdemo.png)
